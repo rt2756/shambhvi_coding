@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python — Playground</title>
+<meta name="description" content="A free space to type any Python and run it right in your browser.">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body>
+  <div class="wrap notes">
+    <header class="hero">
+      <span class="pill">🎮 Playground</span>
+      <h1 class="title"><span class="grad">Python Playground</span></h1>
+      <p class="lead">Type any Python below and press <strong>▶ Run</strong>. Nothing to install — it runs in your browser. (The first run downloads Python once and needs internet.)</p>
+      <nav class="nav-toggle" aria-label="Layout">
+        <a href="index.html">📘 Lessons</a>
+        <a href="practice.html">📝 Practice</a>
+        <a class="active" href="playground.html">🎮 Playground</a>
+      </nav>
+    </header>
+
+    <div class="play-card">
+      <div class="play-bar">
+        <span class="dot r" style="width:11px;height:11px;border-radius:50%;background:#ff5f57;display:inline-block"></span>
+        <span class="dot y" style="width:11px;height:11px;border-radius:50%;background:#febc2e;display:inline-block"></span>
+        <span class="dot g" style="width:11px;height:11px;border-radius:50%;background:#28c840;display:inline-block"></span>
+        <span class="fname">my_program.py</span>
+        <span class="spacer"></span>
+        <button id="reset" class="code-btn copy">Reset</button>
+        <button id="run" class="code-btn run">▶ Run</button>
+      </div>
+      <textarea id="editor" spellcheck="false"># Welcome to your Python playground! 🎉
+# Change anything below, then press ▶ Run.
+
+print("Hello! My name is Shambhvi.")
+
+age = 13
+print("Next year I will be", age + 1)
+
+# Try input too — it will pop up a box to type in:
+# name = input("What is your name? ")
+# print("Nice to meet you,", name)
+</textarea>
+    </div>
+    <p class="play-hint">Tip: press <strong>Tab</strong> for spaces · <strong>Ctrl/Cmd + Enter</strong> to run.</p>
+  </div>
+
+  <script src="assets/js/marked.min.js"></script>
+  <script src="assets/js/runner.js?v=1"></script>
+  <script src="assets/js/playground.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python — Lessons</title>
+<meta name="description" content="Learn Python from scratch — chapter-wise lessons with runnable code, written in plain Markdown and rendered in the browser.">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body>
+  <div class="wrap notes">
+    <header class="hero">
+      <span class="pill">🐍 Python · for beginners</span>
+      <h1 class="title"><span class="grad">Learn to Code</span></h1>
+      <p class="lead">Step-by-step Python lessons. Read a chapter, press <strong>▶ Run</strong> on any code box to see it work, then try it yourself.</p>
+      <nav class="nav-toggle" aria-label="Layout">
+        <a class="active" href="index.html">📘 Lessons</a>
+        <a href="practice.html">📝 Practice</a>
+        <a href="playground.html">🎮 Playground</a>
+      </nav>
+    </header>
+
+    <!-- Lessons are loaded from content/python/*.md and rendered here by assets/js/app.js -->
+    <div id="app" data-content-dir="content/python/" data-mode="notes">
+      <div class="empty"><div class="big">⏳</div><strong>Loading lessons…</strong></div>
+    </div>
+  </div>
+
+  <script src="assets/js/marked.min.js"></script>
+  <script src="assets/js/runner.js?v=1"></script>
+  <script src="assets/js/app.js?v=2"></script>
+</body>
+</html>

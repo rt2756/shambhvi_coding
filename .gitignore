@@ -1,0 +1,23 @@
+# Windows / macOS metadata
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Local build/cache/temp
+build/
+dist/
+.tmp/
+tmp/
+
+# AI / tooling local files
+.claude/

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python — Practice</title>
+<meta name="description" content="Python practice challenges, organised by chapter — try them yourself, then tap to reveal a fully-explained answer.">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body>
+  <div class="wrap questions">
+    <header class="hero">
+      <span class="pill">📝 Practice</span>
+      <h1 class="title"><span class="grad">Try it Yourself</span></h1>
+      <p class="lead">One set of challenges per chapter. Try writing the code first (use the Playground), then tap <strong>Show answer</strong>.</p>
+      <nav class="nav-toggle" aria-label="Layout">
+        <a href="index.html">📘 Lessons</a>
+        <a class="active" href="practice.html">📝 Practice</a>
+        <a href="playground.html">🎮 Playground</a>
+      </nav>
+    </header>
+
+    <!-- Practice is loaded from content/python-practice/*.md and rendered here by assets/js/app.js -->
+    <div id="app" data-content-dir="content/python-practice/" data-mode="questions">
+      <div class="empty"><div class="big">⏳</div><strong>Loading practice…</strong></div>
+    </div>
+  </div>
+
+  <script src="assets/js/marked.min.js"></script>
+  <script src="assets/js/runner.js?v=1"></script>
+  <script src="assets/js/app.js?v=2"></script>
+</body>
+</html>
